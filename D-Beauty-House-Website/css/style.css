@@ -139,7 +139,7 @@ textarea{resize:vertical;min-height:90px}
 .site-footer{background:#0b1c15;border-top:1px solid rgba(212,175,55,.16);padding:64px 0 24px}
 .footer-grid{display:grid;grid-template-columns:1.2fr .8fr .9fr 1.2fr;gap:clamp(24px,3vw,48px);padding-bottom:48px}
 .footer-brand{display:inline-flex;align-items:center;gap:16px;margin-bottom:22px}
-.footer-logo{width:82px;height:82px;object-fit:contain;background:#fff;border-radius:14px;padding:8px}
+.footer-logo{width:100px;height:auto;object-fit:contain}
 .footer-brand strong,.footer-brand small{display:block}
 .footer-brand strong{font-family:var(--serif);font-size:1.25rem;color:var(--cream)}
 .footer-brand small{color:var(--gold-light);font-size:.9rem;line-height:1.45;margin-top:3px}
@@ -205,7 +205,7 @@ textarea{resize:vertical;min-height:90px}
   .site-footer{padding:48px 0 22px}
   .footer-grid{grid-template-columns:1fr;gap:34px;padding-bottom:34px}
   .footer-about{grid-column:auto}
-  .footer-logo{width:70px;height:70px}
+  .footer-logo{width:85px}
   .footer-column{gap:10px}
   .footer-column h2{margin-bottom:6px}
   .footer-map{grid-column:auto}

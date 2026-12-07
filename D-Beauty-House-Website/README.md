@@ -51,6 +51,13 @@ No `vercel.json` is required for this site.
 | Photos | Replace files in `assets/images/` (keep the same file names, or update the `src` paths) |
 | Colours | `css/style.css`, the `:root` block at the top |
 
+## Link previews
+
+The page uses `assets/logo/logo.png` for Open Graph and Twitter link previews. After
+deploying, update `og:image` and `twitter:image` in `index.html` to the full public
+HTTPS URL for that image so social platforms can fetch it reliably. Link-preview
+caches may need to be refreshed after changing the image.
+
 ## Booking
 
 The booking form checks the fields and then opens WhatsApp with the request filled in,
